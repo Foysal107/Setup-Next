@@ -15,7 +15,7 @@ export default function Home() {
         transition={{ duration: 1 }}
         className="text-5xl font-bold mb-4"
       >
-        Hi, I'm <span className="text-blue-400">Foysal Miah</span>
+        Hi, i'm <span className="text-blue-400">Foysal Miah</span>
       </motion.h1>
 
       {/* Animated Subtitle */}
